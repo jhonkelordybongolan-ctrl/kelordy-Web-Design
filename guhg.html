@@ -1,0 +1,752 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<title>About Me</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<style type="text/css">
+.sub-menu{
+border:3px solid black;
+border-collapse: collapse;
+width:100%;
+ table-layout: fixed;
+height:10vh;
+background-color:sandybrown;
+position:fixed;
+ top:10vh;
+text-align:center;
+z-index:999;
+}
+h1{
+text-align:center;
+}
+ .table-row td {
+border:2px solid black;
+}
+.section div{
+min-height:80vh;
+}
+ .section div:nth-child(1){
+background-color:lightblue;  
+}
+.section div:nth-child(2){
+background-color:lightpink;	
+}
+  .section div:nth-child(3){
+    background-color:lightblue;
+}
+ .section div:nth-child(4){
+    background-color:lightpink;
+}
+ .section{
+    margin-top:20vh;
+    display:flex;
+    flex-direction:column;
+}
+  .about{
+    display:flex;
+justify-content:space-between;
+padding:60px 10%;
+gap:20px;  	
+}
+.birth-month{
+    	border: 5px solid black;
+    	width: 99.99%;
+    	height: 50vh;
+    	table-layout: fixed;
+    	border-collapse: collapse;
+    	text-align: center;
+    }
+    .birth-week th, td{
+    	border: 3px solid black ;
+    }
+    .birthday{
+		background-color: skyblue;
+		color: black;
+}
+  .about-text{
+    flex:1;
+}
+  .about-image{
+	   flex:1;
+}
+  .about-image img{
+	   height:75%;
+	   border-radius:75%;
+	   box-shadow:3px 3px 5px rgba(0,0,0,5);
+	   width:70%;
+}
+  #latest,#birth,#educ,#skill{
+	   scroll-margin-top: 20vh;
+}
+  html{
+  	 scroll-behavior:smooth;
+  }
+    
+  @media (max-width:600px){
+	   .section{
+		      flex-direction:column;
+		      text-align:center;
+	}
+  }
+  	section img{
+    height:30%;
+	}
+.greet{
+	font-size:medium;
+	color:black;
+}
+
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-content {
+	 background:lightblue;
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.popup-content img {
+  width: 10vw;
+	 height:20vh;
+  border-radius: 10px;
+}
+#educ img{
+	max-height:80vh;
+	height:100%;
+	border-radius:0;
+}  
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+	align-items: flex-start; 
+}
+
+.skill-box {
+  border: 3px solid black;
+  width: 180px;
+  height: 10px;
+  text-align: center;
+  padding: 0;
+  background-color: white;
+}
+
+.skill-box img {
+  width: 100%;
+  height: 120px;
+  border-radius:0;
+}
+
+.skill-box p {
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+
+  	
+</style>
+<body>
+<header>
+	 <ul class="main-nav">
+    <li><a href="">My Portfolio</a></li>
+	   <li><a href=""><img src="pogi.jpeg"></a></li>
+		<li><a href="index.html">Home Page</a></li>
+		<li><a href="aboutme.html">About Me</a></li>	
+		<li><a href="contact.html">Contacts</a></li>
+		<li><a href="profile.html">Profile</a></li>
+	</ul>
+</header>
+	<table class="sub-menu">
+		<tr class="table-row">
+			 <td><a href="#latest">Latest Updates</a></td>
+			 <td><a href="#birth">Birthday</a></td>
+			 <td><a href="#educ">Education Background</a></td>
+			 <td><a href="#skill">Skills</a></td>			
+		</tr>
+	</table>
+	<div class="section">
+		<div id="latest"class="about">
+			<section class="about-text">
+				<h1>Latest Updates</h1>
+				<p>Im Gerald C. Taroma and I consider myself to be an individual the is always learning and developing. 
+					Although I acknowladeg that I still have room for improvement. I have strenghts that enable me to overcome obstacle. 
+					Every event teaches me valuable lessons about accountability, tolerance, and tenacity. 
+					Even when thimgs get tough, I put a lot of effort into achieving my goals because I value them. 
+					I think that charcter and attitude are equally as important to success as accomplistments. 
+					I work hard every day to improve myself and make my familly proud. </p>
+			</section>
+			<section class="about-image">
+				<img src="pogi.jpeg" alt="hi this is me">
+			</section>
+			</div>
+			<div id="birth"><h2>Birthday</h2>
+				<br><h1>May 09, 2006</h1>
+		<table class="birth-month">
+			<tr class="birth-week">
+				<th>Sunday</th>
+				<th>Monday</th>
+				<th>Tuesday</th>
+				<th>Wednesday</th>
+				<th>Thursday</th>
+				<th>Friday</th>
+				<th>Saturday</th>
+			</tr>
+			<tr>
+				<td><a></a></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td>
+			</tr>
+			<tr>
+				<td>7</td><td>8</td><td class="birthday" onclick="showBirthday()">9</td><td>10</td><td>11</td><td>12</td><td>13</td>
+			</tr>
+			<tr>
+				<td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td>
+			</tr>
+			<tr>
+				<td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td>
+			</tr>
+			<tr>
+				<td>28</td><td>29</td><td>30</td><td>31</td><td></td>
+				<td></td>
+				<td></td>
+			</tr>
+		</table>
+</div>
+<div id="educ"><h2>Education Background</h2>
+<div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+    	<a href="Elementary.html"><img src="lcs.jpg" class="d-block w-100" alt="..."></a>
+    	<h5>LUNA CENTRAL SCHOOL</h5>
+    	<p>POBLACION,LUNA,APAYAO</p>
+    	
+    </div>
+    <div class="carousel-item">
+      <a href="Highschool.html"><img src="spic.jpg" class="d-block w-100" alt="..."></a>
+    	<h5>LUNA NATIONAL HIGH SCHOOL</h5>
+    	<p>POBLACION,LUNA,APAYAO</p>
+    </div>
+    <div class="carousel-item">
+      <a href="College.html"><img src="tpic.jpg" class="d-block w-100" alt="..."></a>
+    	<h5>APAYAO STATE COLLEGE</h5>
+    	<p>SAN ISIDRO,LUNA,APAYAO</p>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+			</div>
+			<div id="skill">
+  <h2 style="text-align:center;">Skills</h2>
+  <div class="skills-container">
+    
+    <div class="skill-box">
+      <img src="tm.jpg" alt="Time Management">
+      <p>Time Management</p>
+    </div>
+
+    <div class="skill-box">
+      <img src="tw.jpg" alt="Teamwork">
+      <p>Teamwork</p>
+    </div>
+    <div class="skill-box">
+      <img src="adap.jpg" alt="Adaptability">
+      <p>Adaptability</p>
+    </div>
+    <div class="skill-box">
+      <img src="inn.jpg" alt="Innovative">
+      <p>Innovative</p>
+    </div>
+    <div class="skill-box">
+      <img src="hw.jpg" alt="Hardworking">
+      <p>Hardworking</p>
+    </div>
+  </div>
+</div>		
+	<div id="birthdayPopup" class="popup">
+  <div class="popup-content">
+    <h1 class="greet"><br><br><br><br><br><br>🎉 Happy Birthday Gerald! 🎉</h1>
+  	<br><br><img src="gegi.jpg" alt="Birthday Image">
+    <br><br>
+  	<br><br><button onclick="closeBirthday()">Close</button>
+  </div>
+</div>
+<audio id="bdayMusic" src="birthday.mp3"></audio>
+<script>function showBirthday() {
+  document.getElementById("birthdayPopup").style.display = "flex";
+  document.getElementById("bdayMusic").play();
+}
+
+function closeBirthday() {
+  document.getElementById("birthdayPopup").style.display = "none";
+  document.getElementById("bdayMusic").pause();
+ document.getElementById("bdayMusic").currentTime = 0;
+}
+</script>		
+</body>
+</html>
+ELEMENTARY 
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+	<meta charset="utf-8">
+
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+	<title>Elementary School</title>
+</head>
+<style type="text/css">
+img{
+	height:10%;
+}
+h1,h2{
+	text-align:center;
+}
+</style>
+<body style="background-color: lightblue;">
+
+<div class="container py-5">
+
+  <h1 class="text-center mb-4">My Elementary School</h1>
+
+  <div class="text-center mb-4">
+    <img src="elogo.jpg" class="rounded-circle img-fluid" style="width:150px; height:150px;" alt="School Logo">
+  </div>
+
+ 
+  <div class="text-center mb-5">
+    <img src="lcs.jpg" class="img-fluid rounded" style="max-width:500px;" alt="School Image">
+  </div>
+
+  <div class="mb-5">
+    <h2>Mission and Vision</h2>
+    <p><strong>Mission:</strong>To protect and promote the right of every Filipino to quality, equitable, culture-based, <br>and complete basic education<br> where:<br><br>
+
+    	<b>Students</b> learn in a child-friendly, gender-sensitive,<br> safe, and motivating environment.<br>
+    	<b>Teachers</b> facilitate learning and<br>constantly nurture every learner.<br>
+    	<b>Administrators and staff,</b> as stewards of<br>the institution, ensure an enabling and<br>supportive environment for effective<br>learning to happen.
+    	<b>Family, community, and other stakeholders</b> are actively engaged and<br>share responsibility for developing life-<br>long learners.</p>
+    <p><strong>Vision:</strong> A We dream of Filipinos<br>who passionately love their country<br>and whose values and competencies<br>enable them to realize their full potential<br>and contribute meaningfully to building the nation.<br><br>As a learner-centered public institution,<br>the Department of Education<br>continuously improves itself<br>to better serve its stakeholders.<br>
+    </p>
+  </div>
+	<div class="mb-5">
+  <h2 class="text-center mb-4">Achievements</h2>
+  <div class="row g-3">
+    <div class="col-md-4">
+      <div class="card shadow-sm text-center p-3">
+        <h5 class="text-primary">Day Care</h5>
+        <p class="mb-0">🏆 Best in Drawing and Writing</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm text-center p-3">
+        <h5 class="text-success">Grade 1</h5>
+        <p class="mb-0">😄 Noisy</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm text-center p-3">
+        <h5 class="text-warning">Grade 2</h5>
+        <p class="mb-0">🥉 8th Place</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow-sm text-center p-3">
+        <h5 class="text-info">Grade 3</h5>
+        <p class="mb-0">🏅 4th Place</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm text-center p-3">
+        <h5 class="text-danger">Grade 4</h5>
+        <p class="mb-0">⭐ Perfect Attendance</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm text-center p-3">
+        <h5 class="text-secondary">Grade 5</h5>
+        <p class="mb-0">⭐ Perfect Attendance</p>
+      </div>
+    </div>
+    <div class="col-md-4 mx-auto">
+      <div class="card shadow-sm text-center p-3">
+        <h5 class="text-dark">Grade 6</h5>
+        <p class="mb-0">⭐ Perfect Attendance</p>
+      </div>
+    </div>
+  </div>
+</div>
+    <h2><br>School Hymn</h2>
+    <p>Verdant are your mountains<br>how bountiful your fields and plains<br>full of life are your rivers clear<br>Oh, Apayao we hold you dear.<br>Peace-loving are your people<br>one in our diversity<br>our limbs and lives we offer<br>	to keep you forever free.<br>Refrain:<br>Forever, Apayao<br>~your beauty so serene<br>inspires all efforts noble<br>for you we’ll live and dream<br>secure in nature’s bounty<br>(united by you we will stand)<br>in harmony we dwell<br>(God holds you in his hand)<br>proudly to all the world we proclaim<br>Apayao, forever!<br>For your forebear’s version<br>Was a distinct identity<br>We pledge to keep their dreams alive<br>Working in peace and harmony.<br>(Repeat Refrain)<br>Coda:<br>Proudly to all the world we proclaim<br>Apayao, Forever!<br>
+    </p>
+  </div>
+</div>
+</body>
+</html>
+
+HIGHSCHOOL
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+	<title>Secondary School</title>
+</head>
+<style type="text/css">
+img{
+	height:10%;
+}
+h1,h2{
+	text-align:center;
+}
+</style>
+<body style="background-color: lightblue;">
+<div class="container py-5">
+  <h1 class="text-center mb-4"> High School</h1>
+  <div class="text-center mb-4">
+    <img src="slogo.jpg" class="rounded-circle img-fluid" style="width:150px; height:150px;" alt="School Logo">
+  </div>
+
+ 
+  <div class="text-center mb-5">
+    <img src="spic.jpg" class="img-fluid rounded" style="max-width:500px;" alt="School Image">
+  </div>
+  <div class="mb-5">
+    <h2>Mission and Vision</h2>
+  	<b>Students</b> learn in a child-friendly, gender-sensitive,<br> safe, and motivating environment.<br>
+    	<b>Teachers</b> facilitate learning and<br>constantly nurture every learner.<br>
+    	<b>Administrators and staff,</b> as stewards of<br>the institution, ensure an enabling and<br>supportive environment for effective<br>learning to happen.
+    	<b>Family, community, and other stakeholders</b> are actively engaged and<br>share responsibility for developing life-<br>long learners.</p>
+    <p><strong>Vision:</strong> A We dream of Filipinos<br>who passionately love their country<br>and whose values and competencies<br>enable them to realize their full potential<br>and contribute meaningfully to building the nation.<br><br>As a learner-centered public institution,<br>the Department of Education<br>continuously improves itself<br>to better serve its stakeholders.<br>
+    </p>
+  </div>
+ <div class="mb-5">
+  <h2 class="text-center mb-4">Achievements</h2>
+  <div class="row g-3">
+    <div class="col-md-4">
+      <div class="card shadow-sm text-center p-3">
+        <h5 class="text-primary">Grade 7</h5>
+        <p class="mb-0"><⭐ Perfect Attendance</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm text-center p-3">
+        <h5 class="text-success">Grade 8</h5>
+        <p class="mb-0">⭐ Perfect Attendance</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm text-center p-3">
+        <h5 class="text-warning">Grade 9</h5>
+        <p class="mb-0">🥉With Honor<br>4th Quarter </p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm text-center p-3">
+        <h5 class="text-info">Grade 10</h5>
+        <p class="mb-0">🏅 With Honor</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow-sm text-center p-3">
+        <h5 class="text-danger">Grade 11</h5>
+        <p class="mb-0">⭐ Perfect Attendance</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow-sm text-center p-3">
+        <h5 class="text-secondary">Grade 12</h5>
+        <p class="mb-0">⭐ Perfect Attendance</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <div id="gradCarousel" class="carousel slide mb-5" data-bs-ride="carousel">
+   <div class="carousel-indicators">
+      <button type="button" data-bs-target="#gradCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#gradCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#gradCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+   <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="spic1.jpeg" class="d-block w-100 rounded" alt="Graduation 1">
+      </div>
+      <div class="carousel-item">
+        <img src="spic2.jpeg" class="d-block w-100 rounded" alt="Graduation 2">
+      </div>
+      <div class="carousel-item">
+        <img src="spic3.jpeg" class="d-block w-100 rounded" alt="Graduation 3">
+      </div>
+    </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#gradCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#gradCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+ <div class="mb-5">
+    <h2>School Hymn</h2>
+    <p>Verdant are your mountains<br>how bountiful your fields and plains<br>full of life are your rivers clear<br>Oh, Apayao we hold you dear.<br>Peace-loving are your people<br>one in our diversity<br>our limbs and lives we offer<br>	to keep you forever free.<br>Refrain:<br>Forever, Apayao<br>~your beauty so serene<br>inspires all efforts noble<br>for you we’ll live and dream<br>secure in nature’s bounty<br>(united by you we will stand)<br>in harmony we dwell<br>(God holds you in his hand)<br>proudly to all the world we proclaim<br>Apayao, forever!<br>For your forebear’s version<br>Was a distinct identity<br>We pledge to keep their dreams alive<br>Working in peace and harmony.<br>(Repeat Refrain)<br>Coda:<br>Proudly to all the world we proclaim<br>Apayao, Forever!<br>
+    </p>
+  </div>
+</div>
+</body>
+</html>
+COLLEGE
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+	<title>Tertiary</title>
+</head>
+<style type="text/css">
+h1,h2{
+	text-align:center;
+}
+</style>
+<body style="background-color:lightblue;">
+
+<div class="container py-5">
+
+  <h1 class="text-center mb-4">Tertiary</h1>
+
+  <div class="text-center mb-4">
+    <img src="acc.jpg" class="rounded-circle img-fluid" style="width:150px; height:150px;" alt="School Logo">
+  </div>
+
+ 
+  <div class="text-center mb-5">
+    <img src="tpic.jpg" class="img-fluid rounded" style="max-width:500px;" alt="School Image">
+  </div>
+
+  <div class="mb-5">
+    <h2>Mission and Vision</h2><br>
+    <p><b>VISION</b><br><br>
+An innovation-driven higher education institution  pursuing excellence in instruction, pioneering research,  community empowerment, entrepreneurship, cultural preservation, and biodiversity protection and conservation.<br><br>
+
+    <b>MISSION</b><br><br>
+Apayao State College is committed to nurturing and developing nation builders in critical fields towards producing graduates equipped with internationally competitive innovations who can transform society for sustainable development.
+  </p>
+  </div>
+   <div class="mb-5">
+    <h2>Achievements</h2>
+    <ul class="list-group">
+    	<li class="list-group-item">7500 Asap</li> 
+    	<li class="list-group-item">7500 Asap</li> 
+    	  <li class="list-group-item">7500 Asap</li> 
+      <li class="list-group-item">10k Ched</li>
+    	<li class="list-group-item">10k Ched</lii> 
+    	<li class="list-group-item">7500 Asap Soon</li> 
+     </ul>
+  </div>
+  
+  <div class="mb-5">
+    <h2><b>School Hymn</b></h2><br>
+    <p>
+
+On March here we are all ASC-ians<br>
+One heart, one soul, one mind<br>
+With joy we bravely all stride, ASC is our pride.<br>
+The future smiles on us, that’s why we study hard.<br>
+This is our school song for the truth, the just, the right.<br><br>
+
+Today we all stand, On ASC verdant land.<br>
+Its beautiful hills and valleys<br>
+Wonderful people, rivers, and trees.<br><br>
+
+Onward we all march, thru faith and hope alive<br>
+Bring forth happy people, undivided peaceful tribe<br>
+Forward we all strive, our visions great and bright<br>
+Nourish body and mind aspirations great divine.<br><br>
+
+Repeat Chorus:
+</p>
+  </div>
+</div>
+</body>
+</html>
+CONTACTS
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<title>Contact</title>
+
+	<link rel="stylesheet" type="text/css" href="style.css">
+
+</head>
+<style type="text/css">
+.btn{
+border:3px solid black;
+}
+.wow{
+	height:20vh;
+	width:10vw;
+}
+</style>
+<body style= "background-image: url('bg.jpg'); background-repeat: no-repeat; background-size:  cover;">
+
+<header>
+	<ul class="main-nav">
+
+		<li><a href="">My Portfolio</a></li>
+
+		<li><a href=""><img src="pogi.jpeg"></a></li>
+
+		<li><a href="index.html">Home Page</a></li>
+
+		<li><a href="aboutme.html">About Me</a></li>	
+
+<li><a href="contact.html">Contacts</a></li>
+<li><a href="profile.html">Profile</a></li>
+</ul>
+</header>	
+	<div class="container text-center mt-5 pt-5">
+		<img class="wow" src="huwow.jpg" alt="Profile Image">
+		<h1 class="mt-3 mb-1"><br>Gerald Taroma</h1>
+		<p class="text-muted mb-2"><b>Aspiring Web Developer</b></p>
+		<p class="mb-2">I am s BSIT student passionate about programing and technology,<br>focused on continuous learning and improving my development skills.
+				</p>
+<br><a href="https://www.facebook.com/share/1EGwadaugQ/"><button type="button" class="btn">FACEBOOK</button></a>
+		<a href="https://www.instagram.com/boyfie_ni_lira?igsh=dzBnN25nbmt3dWxr"><button type="button" class="btn">INSTAGRAM</button></a>
+	</div>
+</body>
+</html>
+PROFILE
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<title>Profile</title>
+
+	<link rel="stylesheet" type="text/css" href="style.css">
+
+</head>
+<style type="text/css">
+#profile {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+</style>
+<body style= "background-image: url('bg.jpg'); background-repeat: no-repeat; background-size:  cover;">
+
+<header>
+	<ul class="main-nav">
+
+		<li><a href="">My Portfolio</a></li>
+
+		<li><a href=""><img src="pogi.jpeg"></a></li>
+
+		<li><a href="index.html">Home Page</a></li>
+
+		<li><a href="aboutme.html">About Me</a></li>	
+
+		<li><a href="contact.html">Contact</a></li>
+
+		<li><a href="profile.html">Profile</a></li>
+
+	</ul>
+
+</header>
+		<div id="profile">
+  <div class="row justify-content-center">
+    
+    <div class="col-lg-20">
+      <div class="card shadow-lg border-0 rounded-4">
+        
+        <div class="row g-0 align-items-center">
+       
+          <div class="col-md-4 d-flex flex-column justify-content-center align-items-center text-center p-4 bg-light">
+            <img src="huwow.jpg" class="img-fluid rounded-circle mb-3" style="width:150px; height:150px; object-fit:cover;">
+            <h5 class="mb-0">Gerald Taroma</h5>
+            <small class="text-muted">Student</small>
+          </div>
+
+          <div class="col-md-8 d-flex align-items-center">
+            <div class="card-body p-4 w-100">
+              <h4 class="card-title mb-3">Profile Information</h4>
+
+              <div class="row mb-2">
+                <div class="col-4 fw-bold">Age:</div>
+                <div class="col-2">19</div>
+              </div>
+
+              <div class="row mb-2">
+                <div class="col-8 fw-bold">Address:</div>
+                <div class="col-17">Turod,Luna,Apayao</div>
+              </div>
+
+              <div class="row mb-2">
+                <div class="col-5 fw-bold">Email:</div>
+                <div class="col-24">geraldtaroma09@gmail.com</div>
+              </div>
+
+              <div class="row mb-3">
+                <div class="col-8 fw-bold">Contact:</div>
+                <div class="col-9">09153555009</div>
+              </div>
+
+              <a href="contact.html" class="btn btn-primary rounded-pill px-4">Contact Me</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
